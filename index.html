@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="as">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10131d">
+  <meta name="description" content="AI Script Master — YouTube script planning workspace">
+  <title>AI Script Master</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <style>
+    :root{color-scheme:dark;--bg:#0d1018;--panel:#171c29;--panel2:#202738;--text:#f4f6fb;--muted:#a8b0c2;--line:#2b3448;--accent:#8b7cff;--accent2:#45d6b0}
+    *{box-sizing:border-box} body{margin:0;background:radial-gradient(circle at 85% 0%,#28204c 0,transparent 34%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Noto Sans Bengali",sans-serif;min-height:100vh}
+    .wrap{max-width:760px;margin:auto;padding:22px 16px 96px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:11px}.logo{width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,#8b7cff,#4b3ca9);display:grid;place-items:center;font-size:21px;font-weight:800;box-shadow:0 8px 25px #6752db44}.brand h1{font-size:17px;margin:0;letter-spacing:.1px}.brand p{font-size:11px;color:var(--muted);margin:2px 0 0}.pill{border:1px solid var(--line);background:#171c29;color:#d8dced;border-radius:999px;padding:7px 11px;font-size:11px}
+    .hero{padding:23px;border:1px solid #453b78;background:linear-gradient(135deg,#28214b,#171c2b 75%);border-radius:23px;margin-bottom:22px;position:relative;overflow:hidden}.hero:after{content:"✦";position:absolute;right:20px;top:9px;font-size:75px;color:#ffffff0c}.eyebrow{color:#c6bdff;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}.hero h2{font-size:25px;line-height:1.22;margin:9px 0}.hero p{color:#c2c5d5;margin:0 0 17px;max-width:470px;font-size:13px}.primary{border:0;background:#9b8cff;color:#171329;border-radius:12px;padding:12px 16px;font-weight:750;font-size:13px;cursor:pointer}.section-head{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 12px}.section-head h3{font-size:16px;margin:0}.section-head span{font-size:11px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.tile{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:16px;text-align:left;color:var(--text);min-height:126px;cursor:pointer}.tile:active,.primary:active{transform:scale(.98)}.tile .ico{width:35px;height:35px;display:grid;place-items:center;border-radius:11px;background:#302b55;color:#c9c0ff;font-size:18px;margin-bottom:12px}.tile strong{display:block;font-size:13px}.tile small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.wide{grid-column:1/-1;min-height:auto;display:flex;align-items:center;gap:13px}.wide .ico{margin:0;flex:none}.wide div:last-child{flex:1}
+    .notice{margin-top:20px;border:1px solid var(--line);background:#131925;border-radius:15px;padding:14px;color:var(--muted);font-size:12px}.notice strong{color:var(--text)}.bottom{position:fixed;bottom:0;left:0;right:0;background:#10141feF;border-top:1px solid var(--line);backdrop-filter:blur(14px);padding:10px 8px calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:center;z-index:5}.nav{width:min(760px,100%);display:flex;justify-content:space-around}.nav button{border:0;background:none;color:var(--muted);font-size:10px;display:grid;gap:3px;justify-items:center;padding:4px 12px}.nav button span{font-size:18px}.nav button.active{color:#c4baff}
+    #toast{position:fixed;left:50%;bottom:85px;transform:translateX(-50%);background:#e9e5ff;color:#201a3b;padding:10px 15px;border-radius:12px;font-size:12px;font-weight:650;opacity:0;pointer-events:none;transition:opacity .2s;white-space:nowrap;z-index:10}#toast.show{opacity:1}
+    @media(min-width:600px){.wrap{padding-top:32px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.wide{grid-column:auto;display:block}.wide .ico{margin-bottom:12px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div class="brand"><div class="logo">✦</div><div><h1>AI Script Master</h1><p>Your YouTube writing workspace</p></div></div>
+      <span class="pill">VERSION 1.0</span>
+    </header>
+    <section class="hero">
+      <div class="eyebrow">Create • Write • Publish</div>
+      <h2>তোমাৰ পৰৱৰ্তী Video-ৰ<br>কাহিনী ইয়াত আৰম্ভ কৰা।</h2>
+      <p>ভিডিঅ'ৰ ধাৰণা সাজু কৰা, Script পৰিকল্পনা কৰা আৰু YouTube Content-ৰ কাম একে ঠাইত সংগঠিত কৰা।</p>
+      <button class="primary" onclick="showMessage('Script Writer পৰৱৰ্তী Step-ত সক্ৰিয় হ’ব।')">＋ নতুন Script আৰম্ভ</button>
+    </section>
+    <div class="section-head"><h3>Writing Studio</h3><span>তোমাৰ Tools</span></div>
+    <section class="grid">
+      <button class="tile" onclick="showMessage('Long Video Script — Step 2-ত আহিব।')"><div class="ico">▤</div><strong>Long Video Script</strong><small>সম্পূৰ্ণ Video Script</small></button>
+      <button class="tile" onclick="showMessage('Shorts Script — Step 2-ত আহিব।')"><div class="ico">▶</div><strong>Shorts Script</strong><small>Short-form Content</small></button>
+      <button class="tile" onclick="showMessage('Hook Generator — Step 2-ত আহিব।')"><div class="ico">⚡</div><strong>Hook Generator</strong><small>আকৰ্ষণীয় আৰম্ভণি</small></button>
+      <button class="tile" onclick="showMessage('Title Generator — Step 3-ত আহিব।')"><div class="ico">✎</div><strong>Title Generator</strong><small>ভিডিঅ'ৰ শিৰোনাম</small></button>
+      <button class="tile" onclick="showMessage('SEO Tools — Step 3-ত আহিব।')"><div class="ico">⌕</div><strong>SEO Assistant</strong><small>Description আৰু Tags</small></button>
+      <button class="tile" onclick="showMessage('Script History — Step 4-ত আহিব।')"><div class="ico">◷</div><strong>Script History</strong><small>সংৰক্ষিত Script</small></button>
+      <button class="tile wide" onclick="showMessage('Premium সুবিধা পিছৰ Version-ত যোগ হ’ব।')"><div class="ico">♛</div><div><strong>Premium Studio</strong><small>Advanced templates আৰু বিশেষ সুবিধা</small></div><span>›</span></button>
+    </section>
+    <section class="notice"><strong>বৰ্তমানৰ অৱস্থা:</strong> এইটো App-ৰ প্ৰথম Dashboard। এই Version-ত AI API বা বিজ্ঞাপন সংযোগ কৰা হোৱা নাই। পৰৱৰ্তী ধাপত Script Editor আৰু তাৰ পিছত AI সুবিধা যোগ কৰা হ’ব।</section>
+  </main>
+  <nav class="bottom"><div class="nav">
+    <button class="active" onclick="showMessage('তুমি Home পৃষ্ঠাত আছা।')"><span>⌂</span>Home</button>
+    <button onclick="showMessage('My Scripts — Step 4-ত আহিব।')"><span>▤</span>My Scripts</button>
+    <button onclick="showMessage('Settings — পৰৱৰ্তী Version-ত আহিব।')"><span>⚙</span>Settings</button>
+  </div></nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script>
+    let toastTimer;
+    function showMessage(message){const el=document.getElementById('toast');el.textContent=message;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2300)}
+    if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
+  </script>
+</body>
+</html>
